@@ -1,0 +1,54 @@
+{
+  "name": "dsh-plugin-xiaohan",
+  "version": "0.2.0",
+  "description": "小憨 · 住在 DeepSeek Harness 窗口里的原皮桌宠，等你确认时挥挥手，任务完成就跳一下。",
+  "author": "InTrepiD",
+  "icon": "./assets/icon.png",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "client.js",
+    "typert.js",
+    "remote.js",
+    "cordis.patch.yml",
+    "locale",
+    "assets",
+    "NOTICE.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-gateway",
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kang-gg/dsh-plugin-xiaohan.git"
+  },
+  "homepage": "https://github.com/Kang-gg/dsh-plugin-xiaohan",
+  "keywords": [
+    "dsh-plugin",
+    "xiaohan",
+    "pet",
+    "小憨"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./typert": "./typert.js",
+    "./remote": "./remote.js",
+    "./locale/zh.json": "./locale/zh.json",
+    "./locale/en.json": "./locale/en.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  }
+}
