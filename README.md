@@ -6,19 +6,23 @@
 
 ## 安装
 
-在有图形界面的 DeepSeek Harness 里打开「插件 → 添加插件」，粘贴下面这一行，核对来源后点击「安装」。如果出现重启提示，先保存手头的工作再重启 DSH。
+在有图形界面的 DeepSeek Harness 里打开「插件 → 添加插件」，保留安装源「npm 官方源」，粘贴下面的包名，核对后点击「安装」。如果出现重启提示，先保存手头的工作再重启 DSH。
+
+```text
+dsh-plugin-xiaohan
+```
+
+* 无需安装 Git。想固定版本可填 `dsh-plugin-xiaohan@0.2.0`。[查看 npm 包](https://www.npmjs.com/package/dsh-plugin-xiaohan)。
+* 已经装了同名本地试验版或旧版，请先卸载旧插件再添加。无需另装小憨桌面程序。
+* 如果 npm 源暂时没有这个版本，在同一个「添加插件」框粘贴下方压缩包地址即可，不需要 Git。也可去 [下载页](https://github.com/Kang-gg/dsh-plugin-xiaohan/releases/tag/v0.2.0) 下载 ZIP，解压到长期保存的位置，在同一个输入框里填含有 `package.json` 的目录绝对路径。安装后保留该目录。
 
 ```text
 https://github.com/Kang-gg/dsh-plugin-xiaohan/archive/refs/tags/v0.2.0.tar.gz
 ```
 
-* 上面的压缩包地址可直接安装，无需 Git，也无需手动解压。只有直接填写 Git 仓库地址或 `github:` 简写时才需要 Git。
-* 已经装了同名本地试验版或旧版，请先卸载旧插件再添加。无需另装小憨桌面程序。
-* 如果在线安装不方便，可去 [下载页](https://github.com/Kang-gg/dsh-plugin-xiaohan/releases/tag/v0.2.0) 下载 ZIP，解压到长期保存的位置，在同一个输入框里填含有 `package.json` 的目录绝对路径。安装后保留该目录。
-
 ## 通过「发现」安装
 
-当前索引使用 Git，需要 DSH 能找到 Git 命令。如果习惯从列表安装，打开「插件 → 实验性插件 → 自定义插件索引」，在「发现 → 添加索引源」填入下面的地址。搜索「小憨」，确认来源和版本后安装。两种方法选一种即可。
+如果习惯从列表安装，打开「插件 → 实验性插件 → 自定义插件索引」，在「发现 → 添加索引源」填入下面的地址。搜索「小憨」，确认来源和版本后安装。两种方法选一种即可。
 
 ```text
 https://raw.githubusercontent.com/Kang-gg/dsh-plugin-xiaohan/main/index.json

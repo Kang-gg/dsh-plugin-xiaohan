@@ -24,11 +24,9 @@
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1798819836,
+          "publishTimestamp": 1798821580,
           "source": {
-            "type": "git",
-            "url": "https://github.com/Kang-gg/dsh-plugin-xiaohan",
-            "commit": "0a04f2bc41d337afed77137188e72c55fd243478"
+            "type": "npm"
           },
           "engines": {
             "dsh": ">=0.4.0-rc.2"
