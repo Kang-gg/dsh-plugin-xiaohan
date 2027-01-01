@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "小憨的插件小窝",
+    "en": "Xiaohan"
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-xiaohan",
+      "title": {
+        "zh": "小憨",
+        "en": "Xiaohan · 小憨"
+      },
+      "description": {
+        "zh": "小憨 · 住在 DeepSeek Harness 窗口里的原皮桌宠，等你确认时挥挥手，任务完成就跳一下。",
+        "en": "A little companion who waves for approvals and jumps when your task finishes."
+      },
+      "author": "InTrepiD",
+      "homepage": "https://github.com/Kang-gg/dsh-plugin-xiaohan",
+      "icon": "assets/icon.png",
+      "repository": {
+        "url": "https://github.com/Kang-gg/dsh-plugin-xiaohan"
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1798819836,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Kang-gg/dsh-plugin-xiaohan",
+            "commit": "0a04f2bc41d337afed77137188e72c55fd243478"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
